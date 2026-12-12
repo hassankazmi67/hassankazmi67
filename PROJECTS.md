@@ -90,7 +90,6 @@ One entry per project: what it does, tech, and honest status. Only verified fact
 
 ### 💼 Upwork — Full-Stack Development
 - **What it does:** React, Next.js, Python (FastAPI) and Chrome Extension development.
-- **Profile:** https://www.upwork.com/freelancers/~01c0304a63701def40
 - **Status:** Profile public; proposals sent per-job with client approval.
 
 ---

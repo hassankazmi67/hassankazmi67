@@ -8,7 +8,7 @@
 
 **I build desktop software, web tools, browser extensions and automation products — end to end, from idea to installer.**
 
-📍 Burewala, Pakistan &nbsp;•&nbsp; 🌐 [CartoGeek](https://cartogeek.com) &nbsp;•&nbsp; 💼 [Upwork](https://www.upwork.com/freelancers/~01c0304a63701def40) &nbsp;•&nbsp; 🛒 [Fiverr](https://www.fiverr.com/jounbaba) &nbsp;•&nbsp; 🧰 [Gumroad](https://kazmishah.gumroad.com)
+📍 Burewala, Pakistan &nbsp;•&nbsp; 🌐 [CartoGeek](https://cartogeek.com)
 
 ![Profile views](https://komarev.com/ghpvc/?username=hassankazmi67&style=flat-square&color=8B5CF6)
 
@@ -135,10 +135,7 @@ My edge is a rare combination: **software engineering + GIS & Remote Sensing** (
 
 ## 📫 Connect With Me
 
-- 💼 **Upwork:** [Hassan Kazmi](https://www.upwork.com/freelancers/~01c0304a63701def40)
-- 🛒 **Fiverr:** [jounbaba](https://www.fiverr.com/jounbaba)
 - 🌐 **Website:** [cartogeek.com](https://cartogeek.com)
-- 🧰 **Gumroad:** [kazmishah.gumroad.com](https://kazmishah.gumroad.com)
 
 <div align="center">
 
